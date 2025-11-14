@@ -1,0 +1,221 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #222;
+    }
+
+    /* Navbar */
+    nav {
+      width: 100%;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      z-index: 10;
+    }
+
+    nav h2 {
+      font-weight: 700;
+      color: #4a4aff;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #4a4aff;
+    }
+
+    /* Hero Section */
+    .hero {
+      width: 100%;
+      padding: 150px 8% 100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      background: linear-gradient(135deg, #4a4aff, #8a5dff, #ff6bd6);
+      color: white;
+    }
+
+    .hero-text {
+      max-width: 550px;
+    }
+
+    .hero-text h1 {
+      font-size: 55px;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      font-size: 17px;
+      opacity: 0.9;
+      margin-bottom: 25px;
+    }
+
+    .hero-text button {
+      background: white;
+      color: #4a4aff;
+      padding: 14px 25px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .hero-text button:hover {
+      background: #f0f0f0;
+      transform: translateY(-3px);
+    }
+
+    .hero img {
+      width: 450px;
+      border-radius: 20px;
+      box-shadow: 0px 20px 60px rgba(0,0,0,0.2);
+    }
+
+    /* Features Section */
+    .features {
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 40px;
+      margin-bottom: 18px;
+    }
+
+    .features p {
+      color: #555;
+      max-width: 600px;
+      margin: auto;
+      margin-bottom: 40px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0px 15px 40px rgba(0,0,0,0.12);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      color: #4a4aff;
+    }
+
+    /* Pricing Section */
+    .pricing {
+      padding: 80px 8%;
+      background: #f0f3ff;
+      text-align: center;
+    }
+
+    .pricing h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .price-box {
+      max-width: 350px;
+      margin: 40px auto;
+      background: white;
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .price-box h3 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #4a4aff;
+    }
+
+    .price-box h1 {
+      font-size: 50px;
+      margin: 15px 0;
+      color: #333;
+    }
+
+    .price-box button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 14px;
+      background: #4a4aff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 17px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .price-box button:hover {
+      background: #3535d6;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: white;
+      padding: 30px 8%;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      opacity: 0.8;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero img {
+        width: 320px;
+      }
+
+      .hero-text h1 {
+        font-size: 40px;
+      }
+    }
